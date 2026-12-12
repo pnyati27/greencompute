@@ -1,4 +1,4 @@
-# build data/regions.csv, the table describing our 5 data centers
+# build data/regions.csv, the table describing our 5 data centers.
 import os
 import pandas as pd
 from download_carbon import OUR_REGIONS   # same list of 5 regions as Step 3

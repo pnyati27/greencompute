@@ -1,0 +1,6 @@
+region,location,carbon_g_per_kwh,lat,lon,gpu_capacity,price_per_gpu_hr,elec_price_per_kwh,pue
+us-east4,Northern Virginia,323.05,39.0,-77.5,16,2.1,0.085,1.1
+us-west1,Oregon,79.23,45.6,-121.2,12,2.25,0.065,1.1
+us-central1,Iowa,412.72,41.3,-95.9,12,2.0,0.06,1.1
+us-south1,Dallas,302.95,32.8,-96.8,10,1.85,0.07,1.1
+us-east1,South Carolina,575.77,33.2,-80.0,10,1.95,0.075,1.1
