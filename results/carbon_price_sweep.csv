@@ -1,10 +1,10 @@
 kind,label,scheduled_pct,carbon_per_job,cost_per_job
-optimizer,$0/kg,96.85,0.804,14.344
-optimizer,$0.2/kg,96.85,0.789,14.348
-optimizer,$1/kg,96.65,0.726,14.3
-optimizer,$5/kg,96.85,0.691,14.452
-optimizer,$20/kg,96.65,0.651,14.487
-optimizer,$100/kg,95.15,0.58,14.057
-simple rule,cost_first,80.65,0.842,14.86
-simple rule,carbon_first,81.0,0.761,14.826
-simple rule,greedy_balanced,80.3,0.743,13.309
+optimizer,$0/kg,96.7,0.806,14.3
+optimizer,$0.2/kg,96.65,0.795,14.315
+optimizer,$1/kg,96.85,0.729,14.4
+optimizer,$5/kg,96.7,0.675,14.44
+optimizer,$20/kg,96.5,0.644,14.466
+optimizer,$100/kg,95.0,0.573,14.018
+simple rule,cost_first,81.15,0.839,14.832
+simple rule,carbon_first,81.0,0.761,14.855
+simple rule,greedy_balanced,80.3,0.742,13.337

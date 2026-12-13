@@ -5,7 +5,7 @@ import pandas as pd
 
 HERE = os.path.dirname(__file__)
 TRACE = os.path.join(HERE, "..", "data", "raw", "openb_pod_list_default.csv")
-REGIONS = os.path.join(HERE, "..", "data", "regions.csv")
+REGIONS = os.environ.get("GC_REGIONS", os.path.join(HERE, "..", "data", "regions.csv"))
 
 # ASSUMPTIONS
 HORIZON = 72          # we simulate 72 hours

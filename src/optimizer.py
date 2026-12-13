@@ -7,7 +7,7 @@ from jobs import HORIZON
 from model import score, DROP_PENALTY, CARBON_PRICE
 
 
-def run_milp(p, w_carbon=CARBON_PRICE, time_limit=60):
+def run_milp(p, w_carbon=CARBON_PRICE, time_limit=180):
     opts, coef, job_of = [], [], []      # one entry per (job, region, start hour) option
     rows, cols, vals = [], [], []        # for the capacity table
     k = 0
@@ -40,6 +40,7 @@ def run_milp(p, w_carbon=CARBON_PRICE, time_limit=60):
          picks @ x <= 1],                      # each job gets at most one option
     )
     problem.solve(solver=cp.HIGHS, time_limit=time_limit, mip_rel_gap=0.01)
+    print(f"Solver status: {problem.status}", flush=True)
 
     plan = {}
     if x.value is not None:

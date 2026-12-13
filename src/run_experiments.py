@@ -18,7 +18,7 @@ from metrics import summarize
 
 STRATEGIES = ["random", "nearest", "cost_first", "carbon_first", "greedy_balanced", "optimizer"]
 LOADS = {"light": 150, "medium": 300, "heavy": 450}    # how many jobs compete for the same GPUs
-RESULTS = os.path.join(os.path.dirname(__file__), "..", "results")
+RESULTS = os.path.join(os.path.dirname(__file__), "..", "results", os.environ.get("GC_TAG", ""))
 
 if __name__ == "__main__":
     ap = argparse.ArgumentParser()
